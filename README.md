@@ -1,10 +1,10 @@
 # CAD STUDIO
 
-A responsive architectural studio website built with Astro, TypeScript and Tailwind CSS. It presents six service areas and three illustrative concept collections across 17 static pages. The concepts are unbuilt studies, not completed client commissions.
+CAD STUDIO is an architectural studio website designed to showcase architectural work, present design services and connect prospective clients with the studio.
 
-This repository is a public portfolio showcase for recruiters and potential clients.
+The website combines architectural imagery, interactive project galleries and a carefully designed browsing experience that reflects the studio's creative identity. The showcased architectural concepts are illustrative, unbuilt studies, not completed client commissions.
 
-## Screenshots
+## Website Preview
 
 18 existing captures from local project reviews, including earlier review iterations. Expand each section for desktop and mobile views; click any image to view it at full size.
 
@@ -62,31 +62,46 @@ This repository is a public portfolio showcase for recruiters and potential clie
 
 </details>
 
-## Features and technology
+## Features
 
-- Responsive layouts, portfolio filtering, modal galleries and interactive service selection.
-- Day-to-dusk comparison, image sequence controls and local enquiry validation.
-- Keyboard and focus handling, reduced-motion support and essential content available without JavaScript.
-- Astro 7, TypeScript, Tailwind CSS 4 and native browser JavaScript; no client UI framework.
-- Responsive AVIF/WebP imagery and self-hosted WOFF2 fonts.
+- 17 static pages covering the studio, portfolio, services and supporting information.
+- Interactive project galleries with category filtering.
+- Dedicated presentations for six architectural services.
+- Project enquiry preview and consultation booking entry points; delivery and booking integrations are pending.
+- Scroll-driven animations and interactive image transitions.
+- Responsive layouts across desktop, tablet and mobile viewport sizes.
 
-## Recorded engineering results
+## Development
 
-Existing local verification recorded on 19 December 2026:
+Built using Astro, TypeScript and Tailwind CSS, the website uses static site generation to serve prebuilt pages with minimal server requirements.
 
-| Check | Result |
+Reusable components and centralized, typed content modules allow architectural projects, services and business information to be updated independently of the website's presentation.
+
+Animations are implemented using native browser APIs, reducing reliance on external animation libraries while supporting reduced-motion preferences.
+
+## Engineering and Quality Assurance
+
+Existing verification records from December 2026:
+
+| Verification | Result |
 | --- | --- |
-| Astro/TypeScript | 57 files; zero errors, warnings or hints |
+| Responsive layout checks | 85 passed |
+| Browser interaction checks | 26 passed |
+| Automated accessibility checks | 34 cases; zero detected WCAG-tagged axe violations |
+| Link and asset checks | 1,263 references verified |
 | Unit tests | 8 passed |
-| Build and internal references | 17 HTML pages, 2 static endpoints; 1,263 references verified |
-| Chromium layout | 85 route/viewport cases; zero failures |
-| Chromium interactions | 26 checks; zero runtime errors |
-| Automated accessibility | 34 cases; zero detected WCAG-tagged axe violations |
+| Lighthouse desktop performance | 100/100 |
+| Lighthouse mobile performance | 98/100 |
+| Private development GitHub CI | Passed |
 
-Historical homepage Lighthouse results from 18 December 2026: performance **98 mobile / 100 desktop**; largest contentful paint **1.1 s / 0.3 s**. These local lab measurements predate later refinements and are not current field measurements. Automated accessibility results are not certification; manual assistive-technology and additional-browser review remain outstanding. No new tests were run for this showcase publication.
+Local checks were recorded on 19 December 2026. Lighthouse results are historical local lab measurements from 18 December 2026, before later refinements; they are not current field measurements. The existing private development CI run was confirmed successful. Automated accessibility checks are not certification; manual assistive-technology, additional-browser and physical-device review remain outstanding. No verification suites were rerun for this README update.
 
-## Status and source availability
+## Technologies
 
-Review edition, version 0.0.1. Enquiry validation sends and stores nothing. Enquiry delivery, booking, final business/legal content and public launch remain pending; the application has not been deployed.
+Astro · TypeScript · Tailwind CSS · Web Animations API · GitHub Actions
 
-The application source code is proprietary and is not publicly available. This repository contains presentation material only and grants no license to the application source code.
+## Repository
+
+This repository serves as a professional showcase of CAD STUDIO. The application source code is proprietary, maintained privately and not publicly available.
+
+The project is a local review edition, version 0.0.1, and has not been deployed. Enquiry validation sends and stores nothing; delivery, booking, final business/legal content and public launch remain pending.
