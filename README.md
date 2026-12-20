@@ -6,11 +6,61 @@ This repository is a public portfolio showcase for recruiters and potential clie
 
 ## Screenshots
 
-Existing captures from the project's production-build review:
+18 existing captures from local project reviews, including earlier review iterations. Expand each section for desktop and mobile views; click any image to view it at full size.
+
+| Desktop homepage | Mobile homepage |
+| --- | --- |
+| ![CAD STUDIO desktop homepage](screenshots/home-desktop.webp) | ![CAD STUDIO mobile homepage](screenshots/home-mobile.webp) |
+
+### Homepage overview
+
+![Homepage composition overview: opening, studio introduction, services, selected work and contact](screenshots/home-overview.webp)
+
+<details open>
+<summary>Portfolio and project pages</summary>
 
 | Desktop | Mobile |
 | --- | --- |
-| ![CAD STUDIO desktop homepage](screenshots/home-desktop.webp) | ![CAD STUDIO mobile homepage](screenshots/home-mobile.webp) |
+| ![Portfolio index on desktop](screenshots/portfolio-desktop.png) | ![Portfolio index on mobile](screenshots/portfolio-mobile.png) |
+| ![Form and proportion concept project on desktop](screenshots/project-desktop.png) | ![Form and proportion concept project on mobile](screenshots/project-mobile.png) |
+
+</details>
+
+<details>
+<summary>Services and architectural rendering</summary>
+
+| Desktop | Mobile |
+| --- | --- |
+| ![Services overview on desktop](screenshots/services-desktop.png) | ![Services overview on mobile](screenshots/services-mobile.png) |
+| ![Architectural rendering service on desktop](screenshots/rendering-desktop.png) | ![Architectural rendering service on mobile](screenshots/rendering-mobile.png) |
+
+</details>
+
+<details>
+<summary>Studio and contact pages</summary>
+
+| Desktop | Mobile |
+| --- | --- |
+| ![Studio page on desktop](screenshots/studio-desktop.png) | ![Studio page on mobile](screenshots/studio-mobile.png) |
+| ![Contact page on desktop](screenshots/contact-desktop.png) | ![Contact page at a small mobile width](screenshots/contact-small-mobile.webp) |
+
+</details>
+
+<details>
+<summary>Mobile navigation and service selection</summary>
+
+| Mobile navigation | Mobile service selection |
+| --- | --- |
+| ![Expanded mobile navigation](screenshots/mobile-menu.webp) | ![Interior design service selected on mobile](screenshots/mobile-services.webp) |
+
+</details>
+
+<details>
+<summary>Interactive lighting study</summary>
+
+![Desktop day-to-dusk comparison with keyboard-accessible slider](screenshots/lighting-study.webp)
+
+</details>
 
 ## Features and technology
 
